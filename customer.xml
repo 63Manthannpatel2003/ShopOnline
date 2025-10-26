@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customers>
+  <customer>
+    <customerId>C001</customerId>
+    <firstName>SWINBURNE UNIVERSITY</firstName>
+    <surname>HAWTHORN</surname>
+    <email>105974663@student.swin.edu.au</email>
+    <password>12345</password>
+  </customer>
+  <customer>
+    <customerId>C002</customerId>
+    <firstName>MANTHAN</firstName>
+    <surname>PATEL</surname>
+    <email>mnp.09.06.03@gmail.com</email>
+    <password>mnp123</password>
+  </customer>
+  <customer>
+    <customerId>C003</customerId>
+    <firstName>Manthan</firstName>
+    <surname>Patel</surname>
+    <email>mnp0603@gmail.com</email>
+    <password>mnp123</password>
+  </customer>
+  <customer>
+    <customerId>C004</customerId>
+    <firstName>ABC</firstName>
+    <surname>XYZ</surname>
+    <email>abc@gmail.com</email>
+    <password>9876</password>
+  </customer>
+  <customer>
+    <customerId>C005</customerId>
+    <firstName>Manthan</firstName>
+    <surname>Patel</surname>
+    <email>manthanpatel@gmail.com</email>
+    <password>0987</password>
+  </customer>
+</customers>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Student Name: Manthan Patel
+         Student ID: s105974663
+         File Desription: Bidding/Browse Items Page -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Items - ShopOnline</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    
+
+    <div class="header">
+        <div class="student-id">Student ID: s105974663</div>
+        <div class="header-content">
+            
+            <div class="logo">ShopOnline</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="./bidding.htm" class="active">Bidding</a></li>
+                    <li><a href="./listing.htm">List Item</a></li>
+                    <li><a href="./maintenance.htm">Maintenance</a></li>
+                    <li><a href="#" id="logoutBtn">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <h2 class="card-title">Current Auction Items</h2>
+            <div id="userInfo" style="margin-bottom: 20px; padding: 10px; background: #f0f9ff; border-radius: 8px;"></div>
+            <div id="itemsContainer" class="grid grid-2"></div>
+        </div>
+    </div>
+
+    <!-- Bid Modal -->
+    <div id="bidModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Place Your Bid</h3>
+                <button class="modal-close" onclick="closeBidModal()">&times;</button>
+            </div>
+            <div id="bidMessage"></div>
+            <form id="bidForm">
+                <input type="hidden" id="bidItemNumber">
+                <div class="form-group">
+                    <label for="bidAmount">Bid Amount ($)</label>
+                    <input type="number" id="bidAmount" step="0.01" min="0" required placeholder="Enter your bid">
+                    <p id="currentBidInfo" style="margin-top: 8px; color: #6b7280; font-size: 0.9rem;"></p>
+                </div>
+                <div style="display: flex; gap: 10px;">
+                    <button type="button" class="btn btn-secondary" onclick="closeBidModal()" style="flex: 1;">Cancel</button>
+                    <button type="submit" class="btn btn-primary" style="flex: 1;">
+                        <span id="bidBtnText">Place Bid</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="bidding.js"></script>
+</body>
+</html>

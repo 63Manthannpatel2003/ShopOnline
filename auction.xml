@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<auction>
+  <item>
+    <itemNumber>I0001</itemNumber>
+    <sellerId>C003</sellerId>
+    <itemName>IPHONE</itemName>
+    <category>PHONE</category>
+    <description>wiuhw2</description>
+    <startPrice>0</startPrice>
+    <reservePrice>100</reservePrice>
+    <buyNowPrice>200</buyNowPrice>
+    <duration>1</duration>
+    <startDate>2025-10-26</startDate>
+    <startTime>12:18:09</startTime>
+    <status>in_progress</status>
+    <currentBid>
+      <bidderId/>
+      <amount>0</amount>
+    </currentBid>
+  </item>
+  <item>
+    <itemNumber>I0002</itemNumber>
+    <sellerId>C003</sellerId>
+    <itemName>SAMSUNG</itemName>
+    <category>PHONE</category>
+    <description>qwfea</description>
+    <startPrice>0</startPrice>
+    <reservePrice>100</reservePrice>
+    <buyNowPrice>200</buyNowPrice>
+    <duration>1</duration>
+    <startDate>2025-10-26</startDate>
+    <startTime>12:19:19</startTime>
+    <status>in_progress</status>
+    <currentBid>
+      <bidderId/>
+      <amount>0</amount>
+    </currentBid>
+  </item>
+  <item>
+    <itemNumber>I0003</itemNumber>
+    <sellerId>C002</sellerId>
+    <itemName>HARRY POTTER</itemName>
+    <category>BOOK</category>
+    <description>There re total 8 parts of this book.</description>
+    <startPrice>30</startPrice>
+    <reservePrice>50</reservePrice>
+    <buyNowPrice>100</buyNowPrice>
+    <duration>2</duration>
+    <startDate>2025-10-26</startDate>
+    <startTime>12:21:36</startTime>
+    <status>in_progress</status>
+    <currentBid>
+      <bidderId/>
+      <amount>30</amount>
+    </currentBid>
+  </item>
+  <item>
+    <itemNumber>I0005</itemNumber>
+    <sellerId>C001</sellerId>
+    <itemName>Home Appliances</itemName>
+    <category>Regular Usage Things</category>
+    <description>Everything will be use in home.</description>
+    <startPrice>50</startPrice>
+    <reservePrice>100</reservePrice>
+    <buyNowPrice>200</buyNowPrice>
+    <duration>1</duration>
+    <startDate>2025-10-26</startDate>
+    <startTime>12:43:43</startTime>
+    <status>in_progress</status>
+    <currentBid>
+      <bidderId/>
+      <amount>50</amount>
+    </currentBid>
+  </item>
+  <item>
+    <itemNumber>I0006</itemNumber>
+    <sellerId>C001</sellerId>
+    <itemName>BICYCLE</itemName>
+    <category>Electric</category>
+    <description>This cycle is working through battery.</description>
+    <startPrice>100</startPrice>
+    <reservePrice>200</reservePrice>
+    <buyNowPrice>250</buyNowPrice>
+    <duration>1</duration>
+    <startDate>2025-10-26</startDate>
+    <startTime>12:47:03</startTime>
+    <status>in_progress</status>
+    <currentBid>
+      <bidderId/>
+      <amount>100</amount>
+    </currentBid>
+  </item>
+</auction>

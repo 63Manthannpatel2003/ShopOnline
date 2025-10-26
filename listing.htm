@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Student Name: Manthan Patel
+         Student ID: s105974663
+         File Desription: Item Listing Page -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Item - ShopOnline</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="student-id">Student ID: s105974663</div>
+
+    <div class="header">
+        <div class="header-content">
+            <div class="logo">ShopOnline</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="bidding.htm">Bidding</a></li>
+                    <li><a href="listing.htm" class="active">List Item</a></li>
+                    <li><a href="maintenance.htm">Maintenance</a></li>
+                    <li><a href="#" id="logoutBtn">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <h2 class="card-title">List New Item for Auction</h2>
+            
+            <div id="message"></div>
+            <div id="userInfo" style="margin-bottom: 20px; padding: 10px; background: #f0f9ff; border-radius: 8px;"></div>
+
+            <form id="listingForm">
+                <div class="form-group">
+                    <label for="itemName">Item Name *</label>
+                    <input type="text" id="itemName" name="itemName" required placeholder="Enter item name">
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category *</label>
+                    <select id="category" name="category" required>
+                        <option value="">Select a category</option>
+                        <option value="other">Other (Add New Category)</option>
+                    </select>
+                </div>
+
+                <div class="form-group" id="newCategoryGroup" style="display: none;">
+                    <label for="newCategory">New Category Name *</label>
+                    <input type="text" id="newCategory" name="newCategory" placeholder="Enter new category name (e.g., Books, Sports, Toys)">
+                    <small style="color: #6b7280; font-size: 0.85rem; margin-top: 4px; display: block;">
+                        Category name should be descriptive and contain only letters, numbers, spaces, hyphens, or ampersands.
+                    </small>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Description *</label>
+                    <textarea id="description" name="description" required placeholder="Describe your item"></textarea>
+                </div>
+
+                <div class="grid grid-2">
+                    <div class="form-group">
+                        <label for="startPrice">Start Price ($)</label>
+                        <input type="number" id="startPrice" name="startPrice" step="0.01" min="0" value="0" placeholder="0.00">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reservePrice">Reserve Price ($) *</label>
+                        <input type="number" id="reservePrice" name="reservePrice" step="0.01" min="0" required placeholder="Minimum price to sell">
+                    </div>
+                </div>
+
+                <div class="grid grid-2">
+                    <div class="form-group">
+                        <label for="buyNowPrice">Buy It Now Price ($) *</label>
+                        <input type="number" id="buyNowPrice" name="buyNowPrice" step="0.01" min="0" required placeholder="Instant purchase price">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="duration">Duration (hours) *</label>
+                        <input type="number" id="duration" name="duration" min="1" required placeholder="Auction duration">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                    <span id="listingBtnText">List Item</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="listing.js"></script>
+</body>
+</html>
